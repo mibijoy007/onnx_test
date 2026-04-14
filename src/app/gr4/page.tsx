@@ -1,3 +1,4 @@
+// This works with the segmenation modele
 "use client";
 
 import { useState, useRef, useEffect, ChangeEvent } from "react";
